@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Jayaraghavendra 👋
 
-<!--
-**jayaraghavendra-r/jayaraghavendra-r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IAM Engineer | Cloud Engineer | Aspiring Cloud Security Engineer
 
-Here are some ideas to get you started:
+I'm an IT professional from Coimbatore, currently working in Bangalore, with experience in Identity and Access Management (IAM), enterprise access management, and cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning about cloud infrastructure, identity security, automation, and modern security practices.
+
+### 💼 Professional Skills
+
+- **Identity & Access Management:** Microsoft Entra ID (Azure AD), Active Directory, RBAC, User Lifecycle Management
+- **Cloud Platforms:** Microsoft Azure, AWS, Google Cloud Platform (GCP)
+- **Scripting:** Python, PowerShell
+- **Operating Systems:** Linux, Windows
+- **Security:** Identity Governance, Access Control, Least Privilege
+
+### 🎯 Current Learning Goals
+
+- Deepening my knowledge of Cloud Security.
+- Improving AWS and Azure hands-on skills.
+- Learning Python automation.
+- Exploring IAM security and Zero Trust architecture.
+- Building practical cloud and security projects.
+
+### 📜 Certifications
+
+- AWS Certified Solutions Architect
+- Google Cloud Certified – Cloud Engineer
+
+### 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL
+- GitHub: https://github.com/jayaraghavendra-r
+
+---
+
+⭐ Always learning, building, and growing in Cloud and Identity Security.
